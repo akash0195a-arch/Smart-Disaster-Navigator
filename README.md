@@ -1,0 +1,2 @@
+# Smart-Disaster-Navigator
+The Smart Disaster Navigation System isa web-based safetyfocused routingapplication designedto helpusers navigatesafelyduringnaturaldisasters suchasfloods,fires,cyclones,andearthquakes.Unlike traditional navigationtools thatprovide thefastest_shortest routethissystemintelligently analyzes hazardzones and guides usersthrough the safest possiblepath.
